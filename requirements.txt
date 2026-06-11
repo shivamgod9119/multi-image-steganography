@@ -1,0 +1,6 @@
+numpy>=1.24
+pillow>=10.0
+matplotlib>=3.7
+pytest>=8.0
+# Optional, only needed for the browser demo (app.py):
+streamlit>=1.30
